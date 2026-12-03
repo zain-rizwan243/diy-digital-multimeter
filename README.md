@@ -15,7 +15,7 @@ planned next steps. No hardware has been built yet.
 | Mode | Range | Method |
 |------|-------|--------|
 | DC voltage | ±76 V | Resistor network into an Arduino analog pin |
-| Current (AC + DC) | up to 30 A | ACS712 30 A module |
+| Current (AC + DC) | up to 30 A | ACS712 30 A module, with automatic AC/DC and polarity detection |
 | Resistance / continuity / diode | 0 to 5 MΩ | Switched reference resistors, with auto-range, auto continuity beep, and auto diode detection |
 | AC voltage | 0 to 600 V RMS | ZMPT module with two 390 kΩ resistors |
 
@@ -74,7 +74,10 @@ the result on analog pin A1. This gives automatic range selection across
 
 
 ### 3. Current (AC + DC)
-An ACS712 30 A module measures both AC and DC current.
+An ACS712 30 A module measures both AC and DC current. The meter
+detects automatically whether the current is AC or DC, and it also
+detects the polarity (direction) of the current, so no manual mode
+switching is needed.
 
 <img width="959" height="443" alt="image" src="https://github.com/user-attachments/assets/92b6d735-0db6-41f0-a45e-9ccee169d0e0" />
 <img width="954" height="469" alt="image" src="https://github.com/user-attachments/assets/83178c4f-8352-408e-bd56-0513b1db900b" />
