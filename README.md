@@ -98,10 +98,12 @@ precautions.
 
 ## Roadmap
 - [x] Phase 1: Individual modes designed and simulated in Proteus
+  - [x] Power Supply
   - [x] DC voltage
   - [x] Current (AC + DC)
   - [x] Resistance / continuity / diode
   - [x] AC voltage
+  - [ ] OLED Interface Testing
 - [ ] Phase 2: Combine the four modes into one firmware and simulation
 - [ ] Phase 3: Add the OLED display (code and simulation)
 - [ ] Phase 4: Design the PCB
@@ -112,10 +114,12 @@ precautions.
 - Proteus (simulation)
 
 ## Repository Contents
-- `1-dc-voltage/` - code and Proteus simulation for DC voltage
-- `2-current-ac-dc/` - code and Proteus simulation for current
-- `3-resistance-diode/` - code and Proteus simulation for resistance, continuity, and diode
-- `4-ac-voltage/` - code and Proteus simulation for AC voltage
+- `1-power-supply/` - Proteus simulation for power supply section
+- `2-dc-voltage/` - code and Proteus simulation for DC voltage
+- `3-current-ac-dc/` - code and Proteus simulation for current
+- `4-resistance-diode/` - code and Proteus simulation for resistance, continuity, and diode
+- `5-ac-voltage/` - code and Proteus simulation for AC voltage
+- `6-oled-interfacing/` - code and Proteus simulation for OLED interfacing
 - `proteus-library/` - MT3608 and ZMPT Proteus library files
 
 ## Author
