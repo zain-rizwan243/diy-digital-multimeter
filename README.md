@@ -141,13 +141,13 @@ combined and connected to the display.
 - Proteus (simulation)
 
 ## Repository Contents
-- `1-power-supply/` - Proteus simulation for power supply section
-- `2-dc-voltage/` - code and Proteus simulation for DC voltage
-- `3-current-ac-dc/` - code and Proteus simulation for current
-- `4-resistance-diode/` - code and Proteus simulation for resistance, continuity, and diode
-- `5-ac-voltage/` - code and Proteus simulation for AC voltage
-- `6-oled-interfacing/` - code and Proteus simulation for OLED interfacing
-- `proteus-library/` - MT3608 and ZMPT Proteus library files
+- `1.1-power-supply/` - Proteus simulation for power supply section
+- `1.2-dc-voltage/` - code and Proteus simulation for DC voltage
+- `1.3-current-ac-dc/` - code and Proteus simulation for current
+- `1.4-resistance-diode/` - code and Proteus simulation for resistance, continuity, and diode
+- `1.5-ac-voltage/` - code and Proteus simulation for AC voltage
+- `1.6-oled-interfacing/` - code and Proteus simulation for OLED interfacing
+- `proteus-library/` - MT3608, ZMPT and OLED Proteus library files
 
 ## Author
 Zain Rizwan - Electrical Engineer<br>
