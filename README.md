@@ -5,10 +5,12 @@ Arduino Nano. It measures DC voltage, AC voltage, AC and DC current,
 and resistance, with automatic range selection, continuity beep, and
 diode detection.
 
-**Status: work in progress.** The four measurement modes have been
-designed and simulated separately in Proteus. Combining them into one
-firmware, the OLED display, the PCB, and the hardware build are
-planned next steps. No hardware has been built yet.
+**Status: work in progress.** The power supply and the four measurement
+modes have been designed and simulated separately in Proteus, and the
+OLED display has been interfaced as an initial test. Combining the
+modes into one firmware, showing live readings on the OLED, the PCB,
+and the hardware build are the next steps. No hardware has been built
+yet.
 
 ## Measurement Modes
 
@@ -26,7 +28,11 @@ planned next steps. No hardware has been built yet.
 - ACS712 30 A current sensor module
 - ZMPT module for AC voltage
 - Buzzer (continuity beep)
-- 1.3 inch OLED display (planned, no code or simulation yet)
+- 1.3 inch OLED display (initial interfacing tested in simulation)
+
+Note: the Proteus simulations use an Arduino Uno as a stand-in for the
+Arduino Nano. Both use the same ATmega328P chip and pin numbering, so
+the code carries over to the Nano.
 
 ## Power Supply
 The 3.7 V lithium battery is charged through a TP4056 module and boosted
@@ -96,16 +102,37 @@ input path reduce the voltage to a level the module can handle.
 simulated, and any hardware build needs proper insulation and safety
 precautions.
 
+## OLED Display (initial interfacing)
+A 1.3 inch OLED is interfaced with the Arduino Nano in simulation
+(`6-oled-interfacing/`). A push button cycles through four screens,
+one for each mode:
+1. DC voltage
+2. Auto-ranging resistance with continuity and diode test
+3. Current sensing (AC + DC)
+4. AC voltage
+
+<img width="844" height="589" alt="image" src="https://github.com/user-attachments/assets/75d0e7d6-3e1e-47a2-ab45-5e8f7cc8ce5d" />
+<p align="center">
+  <img width="23%" alt="DC voltage screen" src="https://github.com/user-attachments/assets/760fbb52-0d1a-4a71-9c49-93b1fa62d313" />
+  <img width="23%" alt="Resistance screen" src="https://github.com/user-attachments/assets/7eba8a87-f30d-4330-aba8-eff4536a3078" />
+  <img width="23%" alt="Current screen" src="https://github.com/user-attachments/assets/ab00bda4-9a26-4ffd-b20f-c0cafdc38c1e" />
+  <img width="23%" alt="AC voltage screen" src="https://github.com/user-attachments/assets/cdc869ee-74eb-478e-a77b-bddd4ff878df" />
+</p>
+
+This is only the initial interfacing. The screens do not show live
+measurements yet, because the four measurement codes still need to be
+combined and connected to the display.
+
 ## Roadmap
 - [x] Phase 1: Individual modes designed and simulated in Proteus
-  - [x] Power Supply
+  - [x] Power supply
   - [x] DC voltage
   - [x] Current (AC + DC)
   - [x] Resistance / continuity / diode
   - [x] AC voltage
-  - [ ] OLED Interface Testing
+  - [x] OLED interface testing
 - [ ] Phase 2: Combine the four modes into one firmware and simulation
-- [ ] Phase 3: Add the OLED display (code and simulation)
+- [ ] Phase 3: Show live measurements on the OLED (code and simulation)
 - [ ] Phase 4: Design the PCB
 - [ ] Phase 5: Build the hardware, test, and calibrate
 
