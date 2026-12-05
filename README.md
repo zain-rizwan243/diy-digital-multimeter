@@ -103,7 +103,7 @@ simulated, and any hardware build needs proper insulation and safety
 precautions.
 
 ## OLED Display (initial interfacing)
-A 1.3 inch OLED is interfaced with the Arduino Nano in simulation
+A 1.3 inch OLED is interfaced with the Arduino in simulation
 (`6-oled-interfacing/`). A push button cycles through four screens,
 one for each mode:
 1. DC voltage
