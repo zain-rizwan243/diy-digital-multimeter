@@ -6,11 +6,10 @@ and resistance, with automatic range selection, continuity beep, and
 diode detection.
 
 **Status: work in progress.** The power supply and the four measurement
-modes have been designed and simulated separately in Proteus, and the
-OLED display has been interfaced as an initial test. Combining the
-modes into one firmware, showing live readings on the OLED, the PCB,
-and the hardware build are the next steps. No hardware has been built
-yet.
+modes have been simulated separately in Proteus and then combined into
+one firmware, which works in simulation. The OLED display is interfaced
+as an initial test. Showing live readings on the OLED, the PCB, and the
+hardware build are the next steps. No hardware has been built yet.
 
 ## Measurement Modes
 
@@ -61,7 +60,6 @@ at A0 protects the pin from overvoltage.
 <img width="1085" height="494" alt="image" src="https://github.com/user-attachments/assets/84f5a6ba-a448-4e9a-b3b9-68711863fcca" />
 
 
-
 ### 2. Resistance, Continuity and Diode Check (0 to 5 MΩ)
 Three known resistors (1 kΩ, 10 kΩ, and 220 kΩ) are connected to digital
 pins D2, D3, and D4. The program selects one of them, which forms a
@@ -102,6 +100,25 @@ input path reduce the voltage to a level the module can handle.
 simulated, and any hardware build needs proper insulation and safety
 precautions.
 
+## Combined Firmware
+All four modes run in one Arduino sketch (`2-combined-firmware/`). A
+push button on D6 (with an external pull-down resistor) cycles through
+the modes, and readings are printed to the Serial Monitor at 9600 baud.
+
+| Mode | Measurement | Pins |
+|------|-------------|------|
+| 1 | DC voltage (±76 V) | A0 |
+| 2 | Resistance / continuity / diode | A1, D2, D3, D4, buzzer on D5 |
+| 3 | AC and DC current (ACS712 30 A) | A2 |
+| 4 | AC voltage (0 to 600 V RMS, ZMPT) | A3 |
+
+The sketch uses `millis()` for the display refresh timing and the button
+debounce, so the mode switch responds without long waits. The OLED is
+not part of this sketch yet.
+
+<img width="746" height="528" alt="image" src="https://github.com/user-attachments/assets/58687832-60fc-47e0-b0f7-5011cdb54d04" />
+
+
 ## OLED Display (initial interfacing)
 A 1.3 inch OLED is interfaced with the Arduino in simulation
 (`6-oled-interfacing/`). A push button cycles through four screens,
@@ -123,6 +140,13 @@ This is only the initial interfacing. The screens do not show live
 measurements yet, because the four measurement codes still need to be
 combined and connected to the display.
 
+## Simulation Notes
+The third-party Proteus libraries for the MT3608 and the ZMPT module
+conflict when both are in the same simulation (only one initializes).
+So the power supply is simulated separately in `1.1-power-supply/`, and
+the combined firmware simulation uses the ZMPT library only, with the
+5 V supply provided directly by a DC source.
+
 ## Roadmap
 - [x] Phase 1: Individual modes designed and simulated in Proteus
   - [x] Power supply
@@ -131,7 +155,7 @@ combined and connected to the display.
   - [x] Resistance / continuity / diode
   - [x] AC voltage
   - [x] OLED interface testing
-- [ ] Phase 2: Combine the four modes into one firmware and simulation
+- [x] Phase 2: Combine the four modes into one firmware and simulation
 - [ ] Phase 3: Show live measurements on the OLED (code and simulation)
 - [ ] Phase 4: Design the PCB
 - [ ] Phase 5: Build the hardware, test, and calibrate
@@ -148,6 +172,7 @@ combined and connected to the display.
 - `1.5-ac-voltage/` - code and Proteus simulation for AC voltage
 - `1.6-oled-interfacing/` - code and Proteus simulation for OLED interfacing
 - `proteus-library/` - MT3608, ZMPT and OLED Proteus library files
+- `2-combined-firmware/` - combined firmware and Proteus simulation
 
 ## Author
 Zain Rizwan - Electrical Engineer<br>
