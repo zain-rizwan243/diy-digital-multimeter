@@ -171,8 +171,8 @@ the combined firmware simulation uses the ZMPT library only, with the
 - `1.4-resistance-diode/` - code and Proteus simulation for resistance, continuity, and diode
 - `1.5-ac-voltage/` - code and Proteus simulation for AC voltage
 - `1.6-oled-interfacing/` - code and Proteus simulation for OLED interfacing
-- `proteus-library/` - MT3608, ZMPT and OLED Proteus library files
 - `2-combined-firmware/` - combined firmware and Proteus simulation
+- `proteus-libraries/` - MT3608, ZMPT and OLED Proteus library files
 
 ## Author
 Zain Rizwan - Electrical Engineer<br>
