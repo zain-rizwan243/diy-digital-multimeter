@@ -42,7 +42,10 @@ it goes to the Nano, the OLED, the ACS712, and the ZMPT module:
 - C2: 100 µF (output side)
 - C3: 0.1 µF (output side, for high-frequency noise)
 
-<img width="727" height="365" alt="image" src="https://github.com/user-attachments/assets/3420489f-8d8e-4bf0-a175-fafe42dc0dde" />
+<!--<img width="727" height="365" alt="image" src="https://github.com/user-attachments/assets/3420489f-8d8e-4bf0-a175-fafe42dc0dde" />-->
+<p align="center">
+  <img width="70%" alt="Resistance Mode" src="https://github.com/user-attachments/assets/3420489f-8d8e-4bf0-a175-fafe42dc0dde" />
+</p>
 
 Note: for simulation purposes, an MT3608 boost converter module is used
 in Proteus in place of the AL253. The MT3608 Proteus library files are
@@ -57,8 +60,10 @@ The red probe connects through a 160 kΩ resistor to analog pin A0. A
 the 0 to 5 V range of the Arduino's ADC. An optional 5.1 V Zener diode
 at A0 protects the pin from overvoltage.
 
-<img width="1085" height="494" alt="image" src="https://github.com/user-attachments/assets/84f5a6ba-a448-4e9a-b3b9-68711863fcca" />
-
+<!--<img width="1085" height="494" alt="image" src="https://github.com/user-attachments/assets/84f5a6ba-a448-4e9a-b3b9-68711863fcca" />-->
+<p align="center">
+  <img width="70%" alt="Resistance Mode" src="https://github.com/user-attachments/assets/84f5a6ba-a448-4e9a-b3b9-68711863fcca"  />
+</p>
 
 ### 2. Resistance, Continuity and Diode Check (0 to 5 MΩ)
 Three known resistors (1 kΩ, 10 kΩ, and 220 kΩ) are connected to digital
@@ -72,9 +77,15 @@ the result on analog pin A1. This gives automatic range selection across
 - **Diode detection:** also automatic. When a diode is detected, the
   forward voltage is shown in the ohmmeter mode.
 
-<img width="816" height="576" alt="image" src="https://github.com/user-attachments/assets/cbca3a00-c794-4549-b49f-6345bd2e3e99" />
+<!--<img width="816" height="576" alt="image" src="https://github.com/user-attachments/assets/cbca3a00-c794-4549-b49f-6345bd2e3e99" />
 <img width="797" height="577" alt="image" src="https://github.com/user-attachments/assets/5508f373-f9d8-46b0-9270-a92843121501" />
-<img width="806" height="579" alt="image" src="https://github.com/user-attachments/assets/c84ae54e-ecf9-48c9-af00-4c7cf85d45d7" />
+<img width="806" height="579" alt="image" src="https://github.com/user-attachments/assets/c84ae54e-ecf9-48c9-af00-4c7cf85d45d7" />-->
+
+<p align="center">
+  <img width="32%" alt="Resistance Mode" src="https://github.com/user-attachments/assets/cbca3a00-c794-4549-b49f-6345bd2e3e99" />
+  <img width="32%" alt="Continuity Mode" src="https://github.com/user-attachments/assets/5508f373-f9d8-46b0-9270-a92843121501" />
+  <img width="32%" alt="Diode Mode" src="https://github.com/user-attachments/assets/c84ae54e-ecf9-48c9-af00-4c7cf85d45d7" />
+</p>
 
 
 ### 3. Current (AC + DC)
@@ -83,18 +94,27 @@ detects automatically whether the current is AC or DC, and it also
 detects the polarity (direction) of the current, so no manual mode
 switching is needed.
 
-<img width="959" height="443" alt="image" src="https://github.com/user-attachments/assets/92b6d735-0db6-41f0-a45e-9ccee169d0e0" />
+<!--<img width="959" height="443" alt="image" src="https://github.com/user-attachments/assets/92b6d735-0db6-41f0-a45e-9ccee169d0e0" />
 <img width="954" height="469" alt="image" src="https://github.com/user-attachments/assets/83178c4f-8352-408e-bd56-0513b1db900b" />
-<img width="930" height="472" alt="image" src="https://github.com/user-attachments/assets/28f95294-a280-4663-99a7-c8eed9480904" />
+<img width="930" height="472" alt="image" src="https://github.com/user-attachments/assets/28f95294-a280-4663-99a7-c8eed9480904" />-->
 
+<p align="center">
+  <img width="32%" alt="AC Current" src="https://github.com/user-attachments/assets/92b6d735-0db6-41f0-a45e-9ccee169d0e0"  />
+  <img width="32%" alt="+ve DC Current" src="https://github.com/user-attachments/assets/83178c4f-8352-408e-bd56-0513b1db900b" />
+  <img width="32%" alt="-ve DC Current" src="https://github.com/user-attachments/assets/28f95294-a280-4663-99a7-c8eed9480904" />
+</p>
 
 ### 4. AC Voltage (0 to 600 V RMS)
 A ZMPT module measures AC voltage. Two 390 kΩ, ½ W resistors in the
 input path reduce the voltage to a level the module can handle.
 
-<img width="1153" height="491" alt="image" src="https://github.com/user-attachments/assets/c5bdb28a-6126-4e29-8909-a7bd9221efbc" />
-<img width="1141" height="470" alt="image" src="https://github.com/user-attachments/assets/cf00a9ae-43e1-4ce7-9c3a-db0ff2bcaf89" />
+<!--<img width="1153" height="491" alt="image" src="https://github.com/user-attachments/assets/c5bdb28a-6126-4e29-8909-a7bd9221efbc" />
+<img width="1141" height="470" alt="image" src="https://github.com/user-attachments/assets/cf00a9ae-43e1-4ce7-9c3a-db0ff2bcaf89" />-->
 
+<p align="center">
+  <img width="48%" alt="AC Current" src="https://github.com/user-attachments/assets/c5bdb28a-6126-4e29-8909-a7bd9221efbc"   />
+  <img width="48%" alt="+ve DC Current" alt="image" src="https://github.com/user-attachments/assets/cf00a9ae-43e1-4ce7-9c3a-db0ff2bcaf89"/>
+</p>
 
 **Warning:** this mode involves high voltage. The design has only been
 simulated, and any hardware build needs proper insulation and safety
@@ -116,10 +136,12 @@ The sketch uses `millis()` for the display refresh timing and the button
 debounce, so the mode switch responds without long waits. The OLED is
 not part of this sketch yet.
 
-<img width="746" height="528" alt="image" src="https://github.com/user-attachments/assets/58687832-60fc-47e0-b0f7-5011cdb54d04" />
+<p align="center">
+<img width="746" height="528" alt="Combined Firmware" src="https://github.com/user-attachments/assets/58687832-60fc-47e0-b0f7-5011cdb54d04" />
+</p>
 
 
-## OLED Display (initial interfacing)
+## OLED Interfacing (initial Test)
 A 1.3 inch OLED is interfaced with the Arduino in simulation
 (`6-oled-interfacing/`). A push button cycles through four screens,
 one for each mode:
@@ -128,7 +150,9 @@ one for each mode:
 3. Current sensing (AC + DC)
 4. AC voltage
 
-<img width="844" height="589" alt="image" src="https://github.com/user-attachments/assets/75d0e7d6-3e1e-47a2-ab45-5e8f7cc8ce5d" />
+<p align="center">
+<img width="70%" alt="image" src="https://github.com/user-attachments/assets/75d0e7d6-3e1e-47a2-ab45-5e8f7cc8ce5d" />
+</p>
 <p align="center">
   <img width="23%" alt="DC voltage screen" src="https://github.com/user-attachments/assets/760fbb52-0d1a-4a71-9c49-93b1fa62d313" />
   <img width="23%" alt="Resistance screen" src="https://github.com/user-attachments/assets/7eba8a87-f30d-4330-aba8-eff4536a3078" />
@@ -139,6 +163,16 @@ one for each mode:
 This is only the initial interfacing. The screens do not show live
 measurements yet, because the four measurement codes still need to be
 combined and connected to the display.
+
+## Combined Firmware with OLED Display
+The four measurement modes and the OLED display are combined into one
+sketch (`3-combined-firmware-oled/`). The OLED shows the live reading
+for the active mode, and the push button on D6 still cycles through
+the modes.
+
+<p align="center">
+<img width="749" height="519" alt="image" src="https://github.com/user-attachments/assets/99014cde-68f4-4738-8bcd-9fdd61e89f66" />
+</p>
 
 ## Simulation Notes
 The third-party Proteus libraries for the MT3608 and the ZMPT module
@@ -156,7 +190,7 @@ the combined firmware simulation uses the ZMPT library only, with the
   - [x] AC voltage
   - [x] OLED interface testing
 - [x] Phase 2: Combine the four modes into one firmware and simulation
-- [ ] Phase 3: Show live measurements on the OLED (code and simulation)
+- [x] Phase 3: Integrate OLED with the combined firmware (code and simulation)
 - [ ] Phase 4: Design the PCB
 - [ ] Phase 5: Build the hardware, test, and calibrate
 
@@ -172,6 +206,7 @@ the combined firmware simulation uses the ZMPT library only, with the
 - `1.5-ac-voltage/` - code and Proteus simulation for AC voltage
 - `1.6-oled-interfacing/` - code and Proteus simulation for OLED interfacing
 - `2-combined-firmware/` - combined firmware and Proteus simulation
+- `3-combined-firmware-oled/` - combined firmware with OLED screen and Proteus simulation
 - `proteus-libraries/` - MT3608, ZMPT and OLED Proteus library files
 
 ## Author
