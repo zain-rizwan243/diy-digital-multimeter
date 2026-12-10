@@ -6,10 +6,10 @@ and resistance, with automatic range selection, continuity beep, and
 diode detection.
 
 **Status: work in progress.** The power supply and the four measurement
-modes have been simulated separately in Proteus and then combined into
-one firmware, which works in simulation. The OLED display is interfaced
-as an initial test. Showing live readings on the OLED, the PCB, and the
-hardware build are the next steps. No hardware has been built yet.
+modes have been simulated separately in Proteus, combined into one
+firmware, and connected to an OLED display that shows live readings,
+all in simulation. The PCB and the hardware build are the next steps.
+No hardware has been built yet.
 
 ## Measurement Modes
 
@@ -166,9 +166,16 @@ combined and connected to the display.
 
 ## Combined Firmware with OLED Display
 The four measurement modes and the OLED display are combined into one
-sketch (`3-combined-firmware-oled/`). The OLED shows the live reading
+sketch (`3-combined-firmware-oled/`). 
+
+The OLED shows the live reading
 for the active mode, and the push button on D6 still cycles through
-the modes.
+the four modes: DC voltage, resistance / continuity / diode, current
+(AC + DC), and AC voltage.
+
+**Simulation setup:** the ZMPT library could not be used together with
+the OLED in the same Proteus simulation, so a sine voltage source with
+a DC bias imitates the ZMPT output for the AC voltage mode.
 
 <p align="center">
 <img width="749" height="519" alt="image" src="https://github.com/user-attachments/assets/99014cde-68f4-4738-8bcd-9fdd61e89f66" />
@@ -176,11 +183,16 @@ the modes.
 
 ## Simulation Notes
 The third-party Proteus libraries for the MT3608 and the ZMPT module
-conflict when both are in the same simulation (only one initializes).
-So the power supply is simulated separately in `1.1-power-supply/`, and
-the combined firmware simulation uses the ZMPT library only, with the
-5 V supply provided directly by a DC source.
+conflict when used in the same simulation (only one initializes), and
+the ZMPT library could not be used alongside the OLED either. So:
+- The power supply (with the MT3608) is simulated separately in
+  `1.1-power-supply/`.
+- The combined firmware simulation (`2-combined-firmware/`) uses the
+  ZMPT library, with the 5 V supply provided directly.
+- The OLED simulation (`3-combined-firmware-oled/`) replaces the ZMPT
+  with a sine voltage source and a DC bias that imitate its output.
 
+  
 ## Roadmap
 - [x] Phase 1: Individual modes designed and simulated in Proteus
   - [x] Power supply
