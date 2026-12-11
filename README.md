@@ -180,6 +180,12 @@ a DC bias imitates the ZMPT output for the AC voltage mode.
 <p align="center">
 <img width="749" height="519" alt="image" src="https://github.com/user-attachments/assets/99014cde-68f4-4738-8bcd-9fdd61e89f66" />
 </p>
+<p align="center">
+  <img width="23%" alt="DC voltage mode" src="https://github.com/user-attachments/assets/b5a4f616-e146-4321-b40b-1e9c795973a6" />
+  <img width="23%" alt="Resistance mode" src="https://github.com/user-attachments/assets/bcffd402-4090-4fbc-9f01-b72a09a759d1" />
+  <img width="23%" alt="Current mode" src="https://github.com/user-attachments/assets/9a564d1d-457e-45ff-8c41-f41a55f13eb5" />
+  <img width="23%" alt="AC voltage mode" src="https://github.com/user-attachments/assets/b04d4010-a1a4-404d-8a5c-ccf7b4775878" />
+</p>
 
 ## Simulation Notes
 The third-party Proteus libraries for the MT3608 and the ZMPT module
