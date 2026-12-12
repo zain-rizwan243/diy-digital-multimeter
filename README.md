@@ -83,8 +83,8 @@ the result on analog pin A1. This gives automatic range selection across
 
 <p align="center">
   <img width="32%" alt="Resistance Mode" src="https://github.com/user-attachments/assets/cbca3a00-c794-4549-b49f-6345bd2e3e99" />
-  <img width="32%" alt="Continuity Mode" src="https://github.com/user-attachments/assets/5508f373-f9d8-46b0-9270-a92843121501" />
-  <img width="32%" alt="Diode Mode" src="https://github.com/user-attachments/assets/c84ae54e-ecf9-48c9-af00-4c7cf85d45d7" />
+  <img width="31%" alt="Continuity Mode" src="https://github.com/user-attachments/assets/5508f373-f9d8-46b0-9270-a92843121501" />
+  <img width="31.5%" alt="Diode Mode" src="https://github.com/user-attachments/assets/c84ae54e-ecf9-48c9-af00-4c7cf85d45d7" />
 </p>
 
 
@@ -99,9 +99,9 @@ switching is needed.
 <img width="930" height="472" alt="image" src="https://github.com/user-attachments/assets/28f95294-a280-4663-99a7-c8eed9480904" />-->
 
 <p align="center">
-  <img width="32%" alt="AC Current" src="https://github.com/user-attachments/assets/92b6d735-0db6-41f0-a45e-9ccee169d0e0"  />
+  <img width="34%" alt="AC Current" src="https://github.com/user-attachments/assets/92b6d735-0db6-41f0-a45e-9ccee169d0e0"  />
   <img width="32%" alt="+ve DC Current" src="https://github.com/user-attachments/assets/83178c4f-8352-408e-bd56-0513b1db900b" />
-  <img width="32%" alt="-ve DC Current" src="https://github.com/user-attachments/assets/28f95294-a280-4663-99a7-c8eed9480904" />
+  <img width="31%" alt="-ve DC Current" src="https://github.com/user-attachments/assets/28f95294-a280-4663-99a7-c8eed9480904" />
 </p>
 
 ### 4. AC Voltage (0 to 600 V RMS)
@@ -113,7 +113,7 @@ input path reduce the voltage to a level the module can handle.
 
 <p align="center">
   <img width="48%" alt="AC Current" src="https://github.com/user-attachments/assets/c5bdb28a-6126-4e29-8909-a7bd9221efbc"   />
-  <img width="48%" alt="+ve DC Current" alt="image" src="https://github.com/user-attachments/assets/cf00a9ae-43e1-4ce7-9c3a-db0ff2bcaf89"/>
+  <img width="49.5%" alt="+ve DC Current" alt="image" src="https://github.com/user-attachments/assets/cf00a9ae-43e1-4ce7-9c3a-db0ff2bcaf89"/>
 </p>
 
 **Warning:** this mode involves high voltage. The design has only been
